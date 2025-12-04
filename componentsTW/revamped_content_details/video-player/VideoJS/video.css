@@ -1,0 +1,170 @@
+/* Video.js Custom Styles */
+
+/* Watermark styling */
+.video-watermark {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+  font-weight: 500;
+  pointer-events: none;
+  z-index: 10;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Video.js player customizations */
+.video-js {
+  width: 100%;
+  height: 100%;
+}
+
+.video-js .vjs-big-play-button {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  line-height: 80px;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.video-js .vjs-big-play-button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.video-js .vjs-control-bar {
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  height: 50px;
+}
+
+.video-js .vjs-play-progress,
+.video-js .vjs-volume-level {
+  background-color: #ff6b6b;
+}
+
+.video-js .vjs-slider {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.video-js .vjs-load-progress {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.video-js .vjs-load-progress div {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Playback rate button styling */
+.video-js .vjs-playback-rate .vjs-playback-rate-value {
+  font-size: 1.2em;
+}
+
+/* Time display styling */
+.video-js .vjs-time-control {
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+}
+
+.video-js .vjs-current-time-display,
+.video-js .vjs-duration-display {
+  font-size: 14px;
+}
+
+/* Seek buttons styling */
+.video-js .vjs-seek-button {
+  cursor: pointer;
+}
+
+.video-js .vjs-seek-button.skip-back .vjs-icon-placeholder:before,
+.video-js .vjs-seek-button.skip-forward .vjs-icon-placeholder:before {
+  font-size: 1.8em;
+}
+
+/* Quality selector styling */
+.video-js .vjs-quality-selector {
+  margin-right: 10px;
+}
+
+/* Fullscreen button */
+.video-js .vjs-fullscreen-control {
+  cursor: pointer;
+}
+
+/* Volume panel styling */
+.video-js .vjs-volume-panel {
+  width: 6em;
+}
+
+.video-js .vjs-volume-panel:hover,
+.video-js .vjs-volume-panel:focus,
+.video-js .vjs-volume-panel.vjs-hover {
+  width: 8em;
+}
+
+/* Progress bar tooltip */
+.video-js .vjs-progress-control .vjs-mouse-display {
+  z-index: 1;
+}
+
+.video-js .vjs-progress-control .vjs-time-tooltip {
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+/* Next/Previous container hover state */
+#nextPreviousContainerRevamped {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+#nextPreviousContainerRevamped.nextPreviousContainerRevamped {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Modal dialog content for live countdown */
+.video-js .vjs-error .vjs-modal-dialog-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .video-watermark {
+    font-size: 12px;
+  }
+
+  .video-js .vjs-big-play-button {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+  }
+
+  .video-js .vjs-control-bar {
+    height: 40px;
+  }
+
+  .video-js .vjs-current-time-display,
+  .video-js .vjs-duration-display {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .video-watermark {
+    font-size: 10px;
+  }
+
+  .video-js .vjs-big-play-button {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+  }
+}
