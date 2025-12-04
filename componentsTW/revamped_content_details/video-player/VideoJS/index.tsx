@@ -118,6 +118,10 @@ const VideoJS = (props: VideoJSProps) => {
         videoElement,
         {
           ...options,
+          // Disable fluid/responsive to maintain fixed 16:9 aspect ratio
+          fluid: false,
+          responsive: false,
+          fill: true,
           controlBar: {
             ...((options && options.controlBar) || {}),
             children: [
@@ -392,8 +396,7 @@ const VideoJS = (props: VideoJSProps) => {
   return (
     <div
       data-vjs-player
-      style={{ position: "relative" }}
-      className="relative flex aspect-video items-center justify-center"
+      className="video-player-container relative flex items-center justify-center"
     >
       <NextPreviousContainer className="z-[2] !h-0 opacity-0 [visibility:hidden]" />
       <div ref={videoRef} className="h-full w-full"></div>
